@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.jupyter/
+.venv/
+venv/
+env/
+
+# Accidental PowerShell-created directory from Unix brace syntax.
+{notebooks,src,data,outputs}/
+
+# Large fine-tuned model artifacts if generated later.
+outputs/bert_airline_sentiment/
+outputs/*.bin
+outputs/*.safetensors
